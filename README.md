@@ -40,14 +40,13 @@ This project uses Natural Language Processing (NLP) and Machine Learning to anal
 ---
 
 ## 📁 Project Structure
-├── app.py # Streamlit frontend
-├── api.py # FastAPI backend
-├── model.ipynb # Model training notebook
-├── career_data.csv # Dataset
-├── career_data.joblib # Processed dataset
-├── career_embeddings.joblib
-├── requirements.txt
-└── README.md
+- app.py # Streamlit frontend
+- api.py # FastAPI backend
+- model.ipynb # Model training notebook
+- career_data.csv # Dataset
+- career_data.joblib # Processed dataset
+- career_embeddings.joblib
+- requirements.txt
 
 
 ---
